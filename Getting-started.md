@@ -9,3 +9,7 @@ We have made a simple tool based on esptool to upload your sketch on the device.
 * Python >2.7
 * PySerial ([How to install PySerial](https://learn.adafruit.com/arduino-lesson-17-email-sending-movement-detector/installing-python-and-pyserial))
 * ArdunetTool
+
+## How to start
+
+Just launch Ardunet.py (on Windows) or start.sh (mac osx, linux) and log in. You will find exemples to get started.
