@@ -8,7 +8,7 @@ We have made a simple tool based on esptool to upload your sketch on the device.
 * Up to date FTDI drivers
 * Python >2.7
 * PySerial ([How to install PySerial](https://learn.adafruit.com/arduino-lesson-17-email-sending-movement-detector/installing-python-and-pyserial))
-* ArdunetTool
+* [ArdunetToo](https://github.com/Karang/Ardunet/tree/master/ArdunetTool)
 
 ## How to start
 
